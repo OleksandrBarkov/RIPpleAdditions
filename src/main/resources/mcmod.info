@@ -1,8 +1,8 @@
 [
 {
-  "modid": "examplemod",
-  "name": "Example Mod",
-  "description": "Example placeholder mod.",
+  "modid": "rippleadditions",
+  "name": "Ripple Additions",
+  "description": "Ripple Additions desc.",
   "version": "${version}",
   "mcversion": "${mcversion}",
   "url": "",
