@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "top": "rpad:blocks/solar_panel_top",
+    "bottom": "rpad:blocks/solar_panel_side",
+    "side": "rpad:blocks/solar_panel_side"
+  }
+}

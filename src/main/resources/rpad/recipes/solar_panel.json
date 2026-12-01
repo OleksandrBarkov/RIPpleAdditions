@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "RDR",
+    "III"
+  ],
+  "key": {
+    "G": { "item": "minecraft:glass" },
+    "R": { "item": "minecraft:redstone" },
+    "D": { "item": "minecraft:daylight_detector" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": { "item": "rpad:solar_panel", "count": 1 }
+}
