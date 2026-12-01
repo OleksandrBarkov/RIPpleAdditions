@@ -86,11 +86,11 @@ jar {
     manifest {
         attributes([
             "Specification-Title": "rippleadditions",
-            "Specification-Vendor": "rippleadditionssareus",
+            "Specification-Vendor": "rippleadditionsrippleton",
             "Specification-Version": "1", // We are version 1 of ourselves
             "Implementation-Title": project.name,
             "Implementation-Version": "${version}",
-            "Implementation-Vendor" :"rippleadditionssareus",
+            "Implementation-Vendor" :"rippleadditionsrippleton",
             "Implementation-Timestamp": new Date().format("yyyy-MM-dd'T'HH:mm:ssZ")
         ])
     }
